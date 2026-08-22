@@ -1,8 +1,8 @@
-# Privacy Policy for CardShard: Companion for Cyberpunk TCG
+# Privacy Policy for CardShard for Cyberpunk TCG
 
 **Effective Date:** August 22, 2026
 
-**CardShard: Companion for Cyberpunk TCG** ("we," "our," or "us") is committed to respecting your privacy. This Privacy Policy explains our practices regarding your information when you use our mobile application (the "App").
+**CardShard for Cyberpunk TCG** ("we," "our," or "us") is committed to respecting your privacy. This Privacy Policy explains our practices regarding your information when you use our mobile application (the "App").
 
 ---
 
